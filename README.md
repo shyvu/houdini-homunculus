@@ -5,3 +5,10 @@ An Houdini Tool to use Kimodo + X-GEM to extract body motion/camera from video f
 
 Still in WIP.
 Deployment in progress, nore information soon.
+
+Sneak peek
+
+
+<img width="1850" height="1186" alt="image" src="https://github.com/user-attachments/assets/9c07d405-50c0-4063-a978-12990ffc0d65" />
+
+<img width="1246" height="911" alt="image" src="https://github.com/user-attachments/assets/99963d2a-f3a5-4bf2-b820-fc06988af30f" />
