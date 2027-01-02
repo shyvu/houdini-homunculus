@@ -1,5 +1,7 @@
 
 
+
+
 <img width="2688" height="1512" alt="Gemini_Generated_Image_a55cfb5c44e8bd73" src="https://github.com/user-attachments/assets/ca3f7f9d-664b-45ad-8ab5-111119fcabfe" />
 
 # Houdini Homunculus
@@ -53,11 +55,11 @@ Early previews of Houdini Homunculus in action.
 
 
 <img width="1850" height="1186" alt="image" src="https://github.com/user-attachments/assets/9c07d405-50c0-4063-a978-12990ffc0d65" />
-
 <img width="1246" height="911" alt="image" src="https://github.com/user-attachments/assets/99963d2a-f3a5-4bf2-b820-fc06988af30f" />
-
 <img width="960" height="540" alt="danceDrake_v001" src="https://github.com/user-attachments/assets/67d8f3c9-8c2e-43e9-9742-6648ac8ca50f" />
-
+<img width="654" height="502" alt="20261231_003045_1(1)" src="https://github.com/user-attachments/assets/1a724bbe-d7aa-4c46-9809-378abecde3fb" />
+<img width="600" height="654" alt="20261231_162729_1_1(1)" src="https://github.com/user-attachments/assets/dbae82c8-5606-45b1-83ed-a0e3d6bab653" />
+<img width="640" height="360" alt="fakerOpti" src="https://github.com/user-attachments/assets/3d6371b4-ca3b-4dea-9805-70b80d1c9aed" />
 
 ---
 
