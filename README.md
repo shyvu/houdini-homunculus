@@ -1,29 +1,68 @@
 <img width="2688" height="1512" alt="Gemini_Generated_Image_a55cfb5c44e8bd73" src="https://github.com/user-attachments/assets/ca3f7f9d-664b-45ad-8ab5-111119fcabfe" />
 
 # Houdini Homunculus
-### AI-Powered Motion & Camera Extraction for SideFX Houdini
+### AI-Powered Motion Reconstruction & Retargeting for SideFX Houdini
 
-> 🚧 **WORK IN PROGRESS** | Video-to-Motion | KineFX Integration
+> 🚧 **WORK IN PROGRESS** | Video-to-Motion | AI-Assisted Animation | KineFX
 
-**Houdini Homunculus** is an experimental Houdini tool that integrates **Kimodo** and **X-GEM** to extract body motion and camera movement from video footage, converting the results into KineFX-compatible animation data for retargeting.
+**Houdini Homunculus** is an experimental AI-powered tool for SideFX Houdini, combining **Kimodo v1.2** and the **latest X-GEM model** to reconstruct body motion and camera movement from video footage.
 
-Designed to bridge AI-driven motion reconstruction and procedural animation workflows directly inside Houdini.
+Designed to bridge AI-driven motion reconstruction with Houdini's procedural animation workflows, Homunculus transforms video-based motion into editable, KineFX-compatible animation data for character retargeting and further refinement.
 
-### 🚧 Development Status
+The goal is simple: **turn video references into usable animation while keeping artists in control.**
+
+---
+
+## ✨ Features
+
+| Feature | Description |
+|---------|-------------|
+| 🎬 **Video-to-Motion** | Reconstruct body motion and camera movement from video footage using Kimodo v1.2 and X-GEM. |
+| 🧠 **Prompt-Guided Animation** | Combine text prompts and reference footage to guide motion generation. |
+| 🎞️ **Sequence Blending** | Combine multiple animation sequences with smooth transitions. |
+| 🦴 **KineFX Retargeting** | Transfer reconstructed motion to different character rigs. |
+| 🔄 **Character Switching** | Easily swap characters while preserving animation workflows. |
+| ⚡ **Motion Smoothing** | Reduce jitter and improve movement continuity. |
+| 🛠️ **Editable Animation** | Refine, adjust, and post-process generated animation inside Houdini. |
+| 🔧 **Experimental Motion Fixes** | Workaround-based corrections for reconstruction artifacts and unstable movements. |
+
+### 💻 Requirements
+
+- **OS:** Windows only
+- **GPU:** NVIDIA recommended
+- **VRAM:** 12 GB minimum recommended
+- **Models:** Kimodo v1.2 + latest X-GEM
+- **Software:** SideFX Houdini / KineFX
 
 > [!NOTE]
-> **Work in Progress**
+> 🚧 **Work in Progress**
 >
-> Houdini Homunculus is currently under active development.
-> Deployment and integration are in progress, with more documentation and details coming soon.
+> Deployment, optimization, and documentation are currently in progress.
+>
+> More information and previews coming soon!
 
-### 🎬 Sneak Peek
+---
 
-Early previews and workflow demonstrations will be shared here as development progresses.
+## 🎬 Sneak Peek
 
-**Stay tuned!**
+Early previews of Houdini Homunculus in action.
+
+*Workflow demonstrations, motion reconstruction examples, and character retargeting previews coming soon.*
 
 
 <img width="1850" height="1186" alt="image" src="https://github.com/user-attachments/assets/9c07d405-50c0-4063-a978-12990ffc0d65" />
 
 <img width="1246" height="911" alt="image" src="https://github.com/user-attachments/assets/99963d2a-f3a5-4bf2-b820-fc06988af30f" />
+
+
+---
+
+## 🎯 Project Philosophy
+
+**AI generates the foundation. Artists refine the result.**
+
+Homunculus is designed to explore how AI-based motion reconstruction can complement traditional animation workflows.
+
+Rather than replacing manual animation or professional motion capture, the project focuses on making reconstructed motion more accessible, editable, and reusable within Houdini. (and also my lazyness exploring Mixamo to grab a quick animation test for FX)
+
+Built for experimentation, procedural workflows, and creative exploration.
